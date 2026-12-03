@@ -8,51 +8,32 @@
   * { box-sizing: border-box; }
   body { margin: 0; font-family: 'Segoe UI', Tahoma, sans-serif; background: #f0f4f8; color: #1a202c; line-height: 1.6; }
 
-  /* ===== HALAMAN DEPAN ===== */
   #landing {
     position: fixed; inset: 0;
     background: linear-gradient(135deg, #1e3a8a, #3b82f6);
     color: #fff; display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    z-index: 9999; text-align: center; padding: 24px 20px;
-    overflow-y: auto;
-    padding: 24px 20px 70px;
+    z-index: 9999; text-align: center;
+    overflow-y: auto; padding: 24px 20px 70px;
   }
-  #landing img {
-    width: 180px; max-width: 55vw; margin-bottom: 18px;
-    filter: drop-shadow(0 8px 20px rgba(0,0,0,.35));
-  }
+  #landing img { width: 180px; max-width: 55vw; margin-bottom: 18px; filter: drop-shadow(0 8px 20px rgba(0,0,0,.35)); }
   #landing h1 { font-size: 2rem; margin: 0 0 10px; }
   #landing p { max-width: 600px; margin: 0 0 12px; }
   #landing .hint { font-size: .85rem; opacity: .85; margin-bottom: 28px; }
-  #landing .copyright {
-    position: absolute;
-    bottom: 14px;
-    left: 0;
-    right: 0;
-    text-align: center;
-    font-size: .78rem;
-    opacity: .8;
-    letter-spacing: .3px;
-    padding: 0 12px;
-  }
+  #landing .copyright { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; font-size: .78rem; opacity: .8; padding: 0 12px; }
   .landing-actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
   .start-btn {
     border: none; cursor: pointer; font-family: inherit;
     padding: 16px 34px; font-size: 1.05rem; font-weight: bold;
-    border-radius: 50px;
-    box-shadow: 0 6px 18px rgba(0,0,0,.25);
-    transition: transform .2s, background .2s, box-shadow .2s;
-    display: inline-flex; align-items: center; gap: 10px;
+    border-radius: 50px; box-shadow: 0 6px 18px rgba(0,0,0,.25);
+    transition: transform .2s; display: inline-flex; align-items: center; gap: 10px;
   }
   .start-btn:hover { transform: scale(1.06); }
   .start-btn.math { background: #fbbf24; color: #1e3a8a; }
   .start-btn.indo { background: #ffffff; color: #1e3a8a; }
 
-  /* ===== PEMBUNGKUS HALAMAN PEMBAHASAN ===== */
   .page { display: none; }
 
-  /* ===== HEADER RINGKAS 1 BARIS ===== */
   header {
     background: linear-gradient(135deg, #1e3a8a, #2563eb);
     color: #fff; padding: 8px 16px;
@@ -64,7 +45,6 @@
   header .title { font-size: .98rem; font-weight: 600; line-height: 1.25; }
   header .title small { display: block; font-size: .72rem; opacity: .85; font-weight: 400; }
 
-  /* ===== TOMBOL HOME (KANAN ATAS HEADER) ===== */
   .home-btn {
     margin-left: auto; flex-shrink: 0;
     width: 40px; height: 40px;
@@ -75,13 +55,9 @@
     color: #fff; cursor: pointer; padding: 0;
     transition: background .18s, color .18s, transform .18s;
   }
-  .home-btn:hover, .home-btn:focus-visible {
-    background: #fbbf24; color: #1e3a8a; transform: scale(1.08);
-    outline: none;
-  }
+  .home-btn:hover, .home-btn:focus-visible { background: #fbbf24; color: #1e3a8a; transform: scale(1.08); outline: none; }
   .home-btn svg { display: block; }
 
-  /* ===== MAIN ===== */
   main { max-width: 920px; margin: 14px auto; padding: 0 16px 40px; }
 
   .section-title {
@@ -90,14 +66,8 @@
     font-size: 1rem; font-weight: 600;
     display: flex; justify-content: space-between; align-items: center;
   }
-  .section-title .badge {
-    background: #fbbf24; color: #1e3a8a; padding: 2px 10px;
-    border-radius: 20px; font-size: .72rem; font-weight: bold;
-  }
-  .section-body {
-    background: #fff; border-radius: 0 0 10px 10px;
-    padding: 6px 18px 12px; box-shadow: 0 2px 10px rgba(0,0,0,.06);
-  }
+  .section-title .badge { background: #fbbf24; color: #1e3a8a; padding: 2px 10px; border-radius: 20px; font-size: .72rem; font-weight: bold; }
+  .section-body { background: #fff; border-radius: 0 0 10px 10px; padding: 6px 18px 12px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
 
   .question { padding: 14px 0; border-bottom: 1px dashed #e2e8f0; }
   .question:last-child { border-bottom: none; }
@@ -110,35 +80,23 @@
   }
 
   .options { display: flex; flex-direction: column; gap: 3px; margin-left: 36px; }
-  .options label {
-    display: flex; align-items: flex-start; gap: 8px;
-    padding: 5px 10px; border-radius: 6px; cursor: pointer;
-    transition: background .15s;
-  }
+  .options label { display: flex; align-items: flex-start; gap: 8px; padding: 5px 10px; border-radius: 6px; cursor: pointer; transition: background .15s; }
   .options label:hover { background: #f1f5f9; }
   .options input { margin-top: 5px; flex-shrink: 0; }
   .opt-key { font-weight: bold; color: #1e3a8a; min-width: 16px; }
 
   .statement-table { width: 100%; border-collapse: collapse; margin-top: 6px; }
-  .statement-table th, .statement-table td {
-    padding: 7px 6px; border-bottom: 1px solid #e2e8f0;
-    text-align: left; font-size: .92rem; vertical-align: top;
-  }
+  .statement-table th, .statement-table td { padding: 7px 6px; border-bottom: 1px solid #e2e8f0; text-align: left; font-size: .92rem; vertical-align: top; }
   .statement-table th { background: #f1f5f9; font-size: .78rem; }
   .statement-table td.bs { text-align: center; white-space: nowrap; width: 64px; }
-  .statement-table label {
-    display: inline-flex; gap: 4px; align-items: center;
-    cursor: pointer; margin: 0 4px;
-  }
+  .statement-table label { display: inline-flex; gap: 4px; align-items: center; cursor: pointer; margin: 0 4px; }
 
-  /* ===== TOMBOL & PANEL PEMBAHASAN ===== */
   .btn-toggle {
     margin: 10px 0 0 36px;
     background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe;
     padding: 6px 14px; border-radius: 20px; font-size: .82rem;
     font-weight: 600; cursor: pointer; display: inline-flex;
-    align-items: center; gap: 6px; transition: background .15s;
-    font-family: inherit;
+    align-items: center; gap: 6px; transition: background .15s; font-family: inherit;
   }
   .btn-toggle:hover { background: #dbeafe; }
   .btn-toggle .arrow { transition: transform .25s; display: inline-block; }
@@ -152,9 +110,15 @@
     transition: max-height .3s ease, padding .3s ease;
     font-size: .9rem; color: #334155;
   }
-  .pembahasan.open { max-height: 1000px; padding: 10px 14px; }
+  .pembahasan.open { max-height: 1500px; padding: 10px 14px; }
   .pembahasan .key { color: #1e3a8a; font-weight: 700; margin-bottom: 4px; }
   .pembahasan .key span { color: #16a34a; }
+
+  .error-banner { background: #fef2f2; border: 2px solid #ef4444; border-radius: 8px; padding: 14px 18px; margin: 14px 0; color: #991b1b; font-size: .9rem; }
+  .error-banner h3 { margin: 0 0 6px; font-size: 1rem; }
+  .error-banner ul { margin: 6px 0 0 20px; padding: 0; }
+  .error-banner code { background: #fee2e2; padding: 1px 5px; border-radius: 3px; font-size: .85em; }
+  .error-banner details { margin-top: 8px; }
 
   @media (max-width: 560px) {
     #landing h1 { font-size: 1.6rem; }
@@ -169,9 +133,7 @@
 </head>
 <body>
 
-<!-- =========================================================
-     HALAMAN DEPAN
-     ========================================================= -->
+<!-- ========================= HALAMAN DEPAN ========================= -->
 <div id="landing">
   <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDXJeJJ9DWykQVF58kDp_k3wEhCESgfgjq9XyRyik147AC3z2mTULQkwi0aVbl_N8fhzgzqo2TC5qkg2TGYwuL0UuGf9V0d06WE2vcwkYBoVR1kx-b9g5RGYq4BTuAbtKG3ZyL13chTY_lYQWGXHrtq8eVraaj38e9kICAXBqb9Jo88c3y6hyphenhyphen0NYxcNQ4/s1600/Dinamis.png" alt="Logo Dinamis">
   <h1>Pembahasan</h1>
@@ -181,372 +143,508 @@
     <button type="button" class="start-btn math" data-target="page-math">Matematika</button>
     <button type="button" class="start-btn indo" data-target="page-indo">Bahasa Indonesia</button>
   </div>
-  <!-- Tambahan: Copyright -->
   <div class="copyright">Copyright © <span id="copyright-year">2026</span> : Rahadi S</div>
 </div>
 
-<!-- =========================================================
-     HALAMAN PEMBAHASAN MATEMATIKA
-     ========================================================= -->
+<!-- ========================= HALAMAN MATEMATIKA ========================= -->
 <div class="page" id="page-math">
   <header>
     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDXJeJJ9DWykQVF58kDp_k3wEhCESgfgjq9XyRyik147AC3z2mTULQkwi0aVbl_N8fhzgzqo2TC5qkg2TGYwuL0UuGf9V0d06WE2vcwkYBoVR1kx-b9g5RGYq4BTuAbtKG3ZyL13chTY_lYQWGXHrtq8eVraaj38e9kICAXBqb9Jo88c3y6hyphenhyphen0NYxcNQ4/s1600/Dinamis.png" alt="Logo">
     <div class="title">Tryout TKA Matematika SD<small>SMPIT-SMAIT BQN Mataram</small></div>
     <button type="button" class="home-btn" title="Kembali ke Halaman Depan" aria-label="Kembali ke Halaman Depan">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M3 10.5 12 3l9 7.5"/>
-        <path d="M5 9.5V21h14V9.5"/>
-        <path d="M9.5 21v-6h5v6"/>
+        <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>
       </svg>
     </button>
   </header>
   <main id="app-math"></main>
 </div>
 
-<!-- =========================================================
-     HALAMAN PEMBAHASAN BAHASA INDONESIA
-     ========================================================= -->
+<!-- ========================= HALAMAN BAHASA INDONESIA ========================= -->
 <div class="page" id="page-indo">
   <header>
     <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDXJeJJ9DWykQVF58kDp_k3wEhCESgfgjq9XyRyik147AC3z2mTULQkwi0aVbl_N8fhzgzqo2TC5qkg2TGYwuL0UuGf9V0d06WE2vcwkYBoVR1kx-b9g5RGYq4BTuAbtKG3ZyL13chTY_lYQWGXHrtq8eVraaj38e9kICAXBqb9Jo88c3y6hyphenhyphen0NYxcNQ4/s1600/Dinamis.png" alt="Logo">
     <div class="title">Tryout TKA Bahasa Indonesia SD<small>SMPIT-SMAIT BQN Mataram</small></div>
     <button type="button" class="home-btn" title="Kembali ke Halaman Depan" aria-label="Kembali ke Halaman Depan">
       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M3 10.5 12 3l9 7.5"/>
-        <path d="M5 9.5V21h14V9.5"/>
-        <path d="M9.5 21v-6h5v6"/>
+        <path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/>
       </svg>
     </button>
   </header>
   <main id="app-indo"></main>
 </div>
 
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     ██  BAGIAN DATA SOAL — EDIT HANYA DI SINI  ██
+
+     TIPS EDIT (untuk pemula):
+     • Setiap objek soal diapit { } dan dipisahkan KOMA antar-soal
+     • JANGAN hapus tanda kutip " " atau koma ,
+     • Nomor soal OTOMATIS — tidak perlu tulis "no"
+     • Untuk PG    : "key": "A"  (satu huruf)
+     • Untuk PGKM  : "keys": ["A","C"]  (array huruf)
+     • Untuk PGKK  : "keys": ["Benar","Salah"]  (urutannya sama dengan statements)
+
+     Urutan soal di halaman = urutan objek di sini.
+     ══════════════════════════════════════════════════════════════════════ -->
+
+<!-- ─── Matematika: PG Sederhana ─── -->
+<script type="application/json" id="data-math-pg">
+[
+  {
+    "q": "Urutan pecahan dari terkecil ke terbesar: 0,35; 2/5; 30%; 0,4 adalah ...",
+    "options": ["30%; 0,35; 2/5; 0,4", "0,35; 30%; 2/5; 0,4", "30%; 2/5; 0,35; 0,4", "0,35; 0,4; 30%; 2/5"],
+    "key": "A",
+    "pembahasan": "Ubah ke persen: 0,35 = 35%; 2/5 = 40%; 30% = 30%; 0,4 = 40%. Urutan dari terkecil: 30% < 0,35 < 2/5 = 0,4. Jadi jawabannya 30%; 0,35; 2/5; 0,4."
+  },
+  {
+    "q": "Rina membeli baju harga Rp120.000 dengan diskon 25%. Ia membayar dengan uang Rp100.000. Kembalian Rina adalah ...",
+    "options": ["Rp10.000", "Rp15.000", "Rp20.000", "Rp30.000"],
+    "key": "A",
+    "pembahasan": "Diskon = 25% × Rp120.000 = Rp30.000. Harga bayar = Rp120.000 − Rp30.000 = Rp90.000. Kembalian = Rp100.000 − Rp90.000 = Rp10.000."
+  },
+  {
+    "q": "Pak Budi memiliki 3/4 kg gula, membeli lagi 0,5 kg, lalu menggunakan 40% dari total gula untuk membuat kue. Gula yang tersisa adalah ...",
+    "options": ["1/2 kg", "2/3 kg", "3/4 kg", "4/5 kg"],
+    "key": "C",
+    "pembahasan": "Total gula = 3/4 + 0,5 = 0,75 + 0,5 = 1,25 kg. Gula terpakai = 40% × 1,25 = 0,5 kg. Sisa = 1,25 − 0,5 = 0,75 kg = 3/4 kg."
+  },
+  {
+    "q": "Lampu A menyala setiap 6 detik dan lampu B setiap 8 detik. Kedua lampu menyala bersama setiap ... detik.",
+    "options": ["12", "18", "24", "48"],
+    "key": "C",
+    "pembahasan": "KPK dari 6 dan 8. 6 = 2 × 3, 8 = 2³. KPK = 2³ × 3 = 24. Jadi kedua lampu menyala bersama setiap 24 detik."
+  },
+  {
+    "q": "24 buku dan 36 pensil akan dibagi rata ke beberapa kelompok. Jumlah kelompok terbanyak yang dapat dibentuk adalah ...",
+    "options": ["6", "8", "12", "18"],
+    "key": "C",
+    "pembahasan": "FPB dari 24 dan 36. 24 = 2³ × 3, 36 = 2² × 3². FPB = 2² × 3 = 12. Jadi kelompok terbanyak adalah 12."
+  },
+  {
+    "q": "Perbandingan uang Ani dan Budi adalah 3 : 5. Jika uang Budi Rp75.000, uang Ani adalah ...",
+    "options": ["Rp30.000", "Rp45.000", "Rp50.000", "Rp60.000"],
+    "key": "B",
+    "pembahasan": "Ani : Budi = 3 : 5. Uang Ani = (3/5) × Rp75.000 = Rp45.000."
+  },
+  {
+    "q": "Resep untuk 4 orang membutuhkan 300 g beras. Untuk 10 orang, beras yang dibutuhkan adalah ...",
+    "options": ["600 g", "700 g", "750 g", "800 g"],
+    "key": "C",
+    "pembahasan": "Perbandingan senilai: 4 orang → 300 g, 10 orang → x. x = (10/4) × 300 = 750 g."
+  },
+  {
+    "q": "Bangun datar yang memiliki 4 sisi sama panjang dan 4 sudut siku-siku adalah ...",
+    "options": ["persegi", "persegi panjang", "belah ketupat", "trapesium"],
+    "key": "A",
+    "pembahasan": "Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku (90°). Persegi panjang hanya sisi berhadapan yang sama panjang; belah ketupat sudutnya tidak siku-siku; trapesium hanya sepasang sisi sejajar."
+  },
+  {
+    "q": "Jaring-jaring yang dapat dilipat menjadi kubus terdiri dari ... persegi.",
+    "options": ["4", "5", "6", "8"],
+    "key": "C",
+    "pembahasan": "Kubus memiliki 6 sisi berbentuk persegi, sehingga jaring-jaringnya terdiri dari 6 persegi."
+  },
+  {
+    "q": "Sebuah persegi panjang berukuran 12 cm × 8 cm. Di dalamnya terdapat segitiga dengan alas 12 cm dan tinggi 8 cm. Luas daerah di luar segitiga adalah ...",
+    "options": ["24 cm²", "36 cm²", "48 cm²", "60 cm²"],
+    "key": "C",
+    "pembahasan": "Luas persegi panjang = 12 × 8 = 96 cm². Luas segitiga = ½ × 12 × 8 = 48 cm². Luas di luar segitiga = 96 − 48 = 48 cm²."
+  },
+  {
+    "q": "Bangun gabungan persegi panjang 12 cm × 5 cm dan persegi 5 cm × 5 cm ditempel tepat di sisi kanan sehingga membentuk persegi panjang 17 cm × 5 cm. Keliling bangun gabungan adalah ...",
+    "options": ["34 cm", "40 cm", "44 cm", "50 cm"],
+    "key": "C",
+    "pembahasan": "Bangun gabungan membentuk persegi panjang 17 cm × 5 cm. Keliling = 2 × (17 + 5) = 2 × 22 = 44 cm."
+  },
+  {
+    "q": "Sudut yang besarnya sama dengan 3/4 putaran penuh adalah ...",
+    "options": ["90°", "180°", "270°", "360°"],
+    "key": "C",
+    "pembahasan": "Satu putaran penuh = 360°. 3/4 × 360° = 270°."
+  },
+  {
+    "q": "2,5 km + 300 m = ... m",
+    "options": ["280", "550", "2.800", "5.300"],
+    "key": "C",
+    "pembahasan": "2,5 km = 2,5 × 1.000 = 2.500 m. 2.500 + 300 = 2.800 m."
+  },
+  {
+    "q": "Mobil menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-rata mobil adalah ...",
+    "options": ["50 km/jam", "60 km/jam", "70 km/jam", "90 km/jam"],
+    "key": "B",
+    "pembahasan": "Kecepatan = jarak / waktu = 180 / 3 = 60 km/jam."
+  },
+  {
+    "q": "Sepeda bergerak dengan kecepatan 12 km/jam menempuh jarak 36 km. Waktu yang diperlukan adalah ...",
+    "options": ["2 jam", "3 jam", "4 jam", "6 jam"],
+    "key": "B",
+    "pembahasan": "Waktu = jarak / kecepatan = 36 / 12 = 3 jam."
+  },
+  {
+    "q": "Data banyak siswa yang menyukai buah: apel 8, jeruk 6, mangga 10, pisang 4. Buah yang paling banyak disukai adalah ...",
+    "options": ["apel", "jeruk", "mangga", "pisang"],
+    "key": "C",
+    "pembahasan": "Dari data: apel 8, jeruk 6, mangga 10, pisang 4. Nilai tertinggi adalah mangga (10)."
+  },
+  {
+    "q": "Diagram batang menunjukkan data: Senin 5, Selasa 7, Rabu 6, Kamis 8. Selisih data tertinggi dan terendah adalah ...",
+    "options": ["2", "3", "4", "5"],
+    "key": "B",
+    "pembahasan": "Data tertinggi = 8 (Kamis), data terendah = 5 (Senin). Selisih = 8 − 5 = 3."
+  }
+]
+</script>
+
+<!-- ─── Matematika: PGK MCMA (pilih semua benar) ─── -->
+<script type="application/json" id="data-math-pgkm">
+[
+  {
+    "q": "Pilih semua pernyataan yang benar.",
+    "options": ["2/3 + 1/6 = 5/6", "0,75 > 3/4", "25% dari 80 = 20", "1/2 : 2/5 = 5/4"],
+    "keys": ["A", "C", "D"],
+    "pembahasan": "A: 2/3 + 1/6 = 4/6 + 1/6 = 5/6 ✓. B: 0,75 = 3/4, tidak lebih besar ✗. C: 25% × 80 = 20 ✓. D: 1/2 : 2/5 = 1/2 × 5/2 = 5/4 ✓. Jawaban: A, C, D."
+  },
+  {
+    "q": "Pilih semua pernyataan yang benar tentang operasi bilangan.",
+    "options": ["0,4 × 2,5 = 1", "3/5 + 20% = 0,8", "1,2 − 1/4 = 0,95", "2/3 × 0,6 = 0,5"],
+    "keys": ["A", "B", "C"],
+    "pembahasan": "A: 0,4 × 2,5 = 1 ✓. B: 0,6 + 0,2 = 0,8 ✓. C: 1,2 − 0,25 = 0,95 ✓. D: 2/3 × 0,6 = 2/3 × 3/5 = 2/5 = 0,4 ≠ 0,5 ✗. Jawaban: A, B, C."
+  },
+  {
+    "q": "Pilih semua pernyataan yang benar.",
+    "options": ["Volume kubus rusuk 6 cm adalah 216 cm³.", "Volume balok 10 cm × 4 cm × 3 cm adalah 120 cm³.", "Volume tabung r = 7 cm dan t = 10 cm adalah 1.540 cm³.", "2 liter sama dengan 200 cm³."],
+    "keys": ["A", "B", "C"],
+    "pembahasan": "A: 6³ = 216 ✓. B: 10 × 4 × 3 = 120 ✓. C: πr²t = 22/7 × 49 × 10 = 1.540 ✓. D: 2 liter = 2.000 cm³ ≠ 200 ✗. Jawaban: A, B, C."
+  },
+  {
+    "q": "Pilih semua pernyataan yang benar.",
+    "options": ["Volume kubus rusuk 4 cm adalah 64 cm³.", "Volume balok 8 cm × 5 cm × 2 cm adalah 80 cm³.", "Volume tabung r = 10 cm dan t = 7 cm adalah 2.200 cm³.", "1 m³ sama dengan 100 liter."],
+    "keys": ["A", "B", "C"],
+    "pembahasan": "A: 4³ = 64 ✓. B: 8 × 5 × 2 = 80 ✓. C: 22/7 × 100 × 7 = 2.200 ✓. D: 1 m³ = 1.000 liter ≠ 100 ✗. Jawaban: A, B, C."
+  },
+  {
+    "q": "Data: 5, 6, 7, 7, 8, 9. Pilih semua pernyataan yang benar.",
+    "options": ["Mean data adalah 7.", "Modus data adalah 7.", "Median data adalah 7.", "Selisih data tertinggi dan terendah adalah 5."],
+    "keys": ["A", "B", "C"],
+    "pembahasan": "Mean = (5+6+7+7+8+9)/6 = 42/6 = 7 ✓. Modus = 7 ✓. Median = (7+7)/2 = 7 ✓. Selisih = 9 − 5 = 4 ≠ 5 ✗. Jawaban: A, B, C."
+  },
+  {
+    "q": "Data: 8, 6, 7, 9, 10, 6, 8. Pilih semua pernyataan yang benar.",
+    "options": ["Mean data adalah 8.", "Modus data adalah 6 dan 8.", "Median data adalah 8.", "Data terbesar adalah 10."],
+    "keys": ["B", "C", "D"],
+    "pembahasan": "Urut: 6, 6, 7, 8, 8, 9, 10. Mean = 54/7 ≈ 7,71 ≠ 8 ✗. Modus = 6 dan 8 (muncul 2×) ✓. Median = 8 ✓. Terbesar = 10 ✓. Jawaban: B, C, D."
+  }
+]
+</script>
+
+<!-- ─── Matematika: PGK Kategori (Benar/Salah) ─── -->
+<script type="application/json" id="data-math-pgkk">
+[
+  {
+    "q": "Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["KPK 12 dan 18 adalah 36.", "FPB 20 dan 30 adalah 10.", "Pola 3, 6, 12, 24, ... suku ke-5 adalah 48.", "KPK 8 dan 12 sama dengan FPB 24 dan 36."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "KPK 12, 18 = 36 ✓. FPB 20, 30 = 10 ✓. Pola ×2: 3, 6, 12, 24, 48 ✓. KPK 8, 12 = 24; FPB 24, 36 = 12 (tidak sama) ✗."
+  },
+  {
+    "q": "Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["FPB 48 dan 60 adalah 12.", "KPK 10 dan 15 adalah 30.", "Pola 2, 5, 8, 11, ... suku ke-6 adalah 17.", "KPK 6 dan 9 adalah 54."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "FPB 48, 60 = 12 ✓. KPK 10, 15 = 30 ✓. Pola +3: 2, 5, 8, 11, 14, 17 ✓. KPK 6, 9 = 18 ≠ 54 ✗."
+  },
+  {
+    "q": "Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Luas kertas A4 kira-kira 600 cm².", "Volume bak 2 m × 1 m × 1 m sama dengan 2.000 liter.", "Jika panjang dan lebar persegi panjang diperbesar 2 kali, luasnya menjadi 2 kali.", "Sudut 90° lebih kecil dari sudut 120°."],
+    "keys": ["Benar", "Benar", "Salah", "Benar"],
+    "pembahasan": "A4 ≈ 21 × 29,7 ≈ 623 cm² ≈ 600 ✓. 2 × 1 × 1 = 2 m³ = 2.000 liter ✓. Jika panjang & lebar 2×, luas = 4× (bukan 2×) ✗. 90° < 120° ✓."
+  },
+  {
+    "q": "Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Kubus memiliki 12 rusuk.", "Balok memiliki 6 sisi.", "Tabung memiliki 2 sisi datar dan 1 sisi lengkung.", "Jika semua rusuk balok diperbesar 2 kali, volumenya menjadi 2 kali."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "Kubus 12 rusuk ✓. Balok 6 sisi ✓. Tabung: 2 lingkaran + 1 selimut lengkung ✓. Rusuk 2× → volume 8× (bukan 2×) ✗."
+  },
+  {
+    "q": "Tabel nilai ulangan: Andi 70, Budi 80, Citra 90, Dita 80. Tentukan Benar/Salah.",
+    "statements": ["Modus nilai adalah 80.", "Rata-rata nilai adalah 80.", "Median nilai adalah 80.", "Selisih nilai tertinggi dan terendah adalah 30."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "Modus = 80 (muncul 2×) ✓. Mean = (70+80+90+80)/4 = 320/4 = 80 ✓. Median: 70, 80, 80, 90 → (80+80)/2 = 80 ✓. Selisih = 90 − 70 = 20 ≠ 30 ✗."
+  },
+  {
+    "q": "Diagram batang penjualan: Januari 20, Februari 25, Maret 30, April 25. Tentukan Benar/Salah.",
+    "statements": ["Penjualan tertinggi terjadi pada Maret.", "Modus penjualan adalah 25.", "Rata-rata penjualan adalah 25.", "Penjualan April lebih tinggi dari Februari."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "Tertinggi = 30 (Maret) ✓. Modus = 25 (muncul 2×) ✓. Mean = (20+25+30+25)/4 = 100/4 = 25 ✓. April 25 = Februari 25 (tidak lebih tinggi) ✗."
+  },
+  {
+    "q": "Data pengunjung perpustakaan: Senin 30, Selasa 35, Rabu 40, Kamis 35, Jumat 45. Tentukan Benar/Salah.",
+    "statements": ["Modus data adalah 35.", "Median data adalah 35.", "Rata-rata data adalah 37.", "Selisih pengunjung terbanyak dan tersedikit adalah 10."],
+    "keys": ["Benar", "Benar", "Benar", "Salah"],
+    "pembahasan": "Modus = 35 (muncul 2×) ✓. Urut: 30, 35, 35, 40, 45 → median = 35 ✓. Mean = 185/5 = 37 ✓. Selisih = 45 − 30 = 15 ≠ 10 ✗."
+  }
+]
+</script>
+
+<!-- ─── Bahasa Indonesia: PG Sederhana ─── -->
+<script type="application/json" id="data-indo-pg">
+[
+  {
+    "q": "Bacalah kalimat berikut! \"Petani di desa Sukamaju memanen padi dengan mesin modern. Hasil panen mereka meningkat pesat.\" Kata \"modern\" pada kalimat tersebut bermakna ...",
+    "options": ["kuno", "canggih", "sederhana", "tradisional"],
+    "key": "B",
+    "pembahasan": "Kata \"modern\" bermakna 'terbaru/canggih', sehingga lawan katanya kuno/tradisional. Berdasarkan konteks kalimat, mesin modern meningkatkan hasil panen, sehingga makna yang tepat adalah canggih."
+  },
+  {
+    "q": "Bacalah kalimat berikut! \"Pemerintah menggalakkan program vaksinasi untuk mencegah penularan penyakit.\" Makna kata \"vaksinasi\" adalah ...",
+    "options": ["pengobatan penyakit", "pemberian vaksin untuk menimbulkan kekebalan", "pemeriksaan kesehatan", "penyuluhan gizi"],
+    "key": "B",
+    "pembahasan": "Vaksinasi berasal dari kata dasar 'vaksin' + akhiran '-asi' yang berarti proses pemberian vaksin. Tujuannya adalah menimbulkan kekebalan tubuh agar tidak mudah terserang penyakit."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Banjir melanda Kecamatan Sukarame pada Selasa malam. Sebanyak 150 rumah terendam dan 300 warga mengungsi ke balai desa.\" Fakta yang sesuai dengan teks adalah ...",
+    "options": ["Banjir terjadi pada Senin siang.", "Warga mengungsi ke sekolah.", "Sebanyak 150 rumah terendam banjir.", "300 rumah rusak akibat banjir."],
+    "key": "C",
+    "pembahasan": "Teks menyebutkan banjir terjadi Selasa malam (bukan Senin siang), warga mengungsi ke balai desa (bukan sekolah), 150 rumah terendam, dan 300 warga (bukan rumah) mengungsi. Jawaban yang sesuai fakta teks adalah 150 rumah terendam banjir."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Festival Budaya Nusantara digelar di Lapangan Merdeka selama tiga hari, mulai 10 hingga 12 Mei. Acara ini menampilkan tari tradisional dari 15 provinsi.\" Data spesifik yang terdapat dalam teks adalah ...",
+    "options": ["Festival digelar di balai kota.", "Festival berlangsung selama tiga hari.", "Acara diikuti 20 provinsi.", "Festival dimulai tanggal 12 Mei."],
+    "key": "B",
+    "pembahasan": "Data spesifik berdasarkan teks: lokasi di Lapangan Merdeka (bukan balai kota), durasi 3 hari, diikuti 15 provinsi (bukan 20), dimulai 10 Mei (bukan 12 Mei). Jawaban yang benar adalah 'Festival berlangsung selama tiga hari'."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Pagi itu di tepi sawah, Rani berjalan riang sambil membawa bekal. Burung-burung berkicau menyambut mentari. Ia akan mengantar makan siang untuk ayahnya yang sedang bertani.\" Latar tempat cerita tersebut adalah ...",
+    "options": ["di pasar", "di tepi sawah", "di sekolah", "di hutan"],
+    "key": "B",
+    "pembahasan": "Latar tempat ditunjukkan oleh frasa \"di tepi sawah\" pada kalimat pertama. Latar waktu 'pagi itu', latar suasana 'riang'."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Suatu hari, Kancil berjalan di hutan dan bertemu Buaya. Kancil yang cerdik berhasil mengelabui Buaya dengan tipu dayanya.\" Tokoh utama dalam cerita tersebut adalah ...",
+    "options": ["Buaya", "Petani", "Kancil", "Kera"],
+    "key": "C",
+    "pembahasan": "Tokoh utama adalah tokoh yang mendominasi cerita. Kancil adalah tokoh yang aktif berjalan dan mengelabui Buaya sehingga menjadi tokoh utama."
+  },
+  {
+    "q": "Bacalah paragraf berikut! \"Mangrove memiliki banyak manfaat bagi lingkungan pesisir. Akar mangrove mampu menahan abrasi pantai. Selain itu, mangrove menjadi tempat hidup berbagai jenis ikan dan udang. Hutan mangrove juga menjadi rumah bagi burung-burung air.\" Ide pokok paragraf tersebut adalah ...",
+    "options": ["Mangrove menjadi rumah burung air.", "Manfaat mangrove bagi lingkungan pesisir.", "Ikan dan udang hidup di mangrove.", "Akar mangrove menahan abrasi."],
+    "key": "B",
+    "pembahasan": "Kalimat pertama menyatakan gagasan utama: 'Mangrove memiliki banyak manfaat bagi lingkungan pesisir'. Kalimat-kalimat berikutnya adalah gagasan pendukung yang menjelaskan manfaat tersebut."
+  },
+  {
+    "q": "Bacalah paragraf berikut! \"Olahraga sangat penting bagi kesehatan. Dengan berolahraga, tubuh menjadi lebih bugar. Olahraga juga dapat mengurangi risiko penyakit jantung. Selain itu, olahraga membuat pikiran lebih segar.\" Gagasan pendukung paragraf tersebut adalah ...",
+    "options": ["Olahraga membuat tubuh bugar, mengurangi risiko penyakit jantung, dan menyegarkan pikiran.", "Olahraga hanya bermanfaat untuk jantung.", "Olahraga tidak perlu dilakukan setiap hari.", "Olahraga hanya untuk atlet."],
+    "key": "A",
+    "pembahasan": "Gagasan pendukung adalah kalimat-kalimat penjelas. Dalam paragraf ini disebutkan tiga manfaat olahraga: tubuh bugar, mengurangi risiko penyakit jantung, dan pikiran lebih segar."
+  },
+  {
+    "q": "Bacalah kalimat berikut! \"Rina adalah anak yang ringan tangan. Ia selalu membantu ibu di rumah dan teman-temannya di sekolah.\" Makna ungkapan \"ringan tangan\" adalah ...",
+    "options": ["suka memukul", "suka menolong", "malas bekerja", "tangan yang lemah"],
+    "key": "B",
+    "pembahasan": "Ungkapan 'ringan tangan' bermakna suka menolong/mudah membantu orang lain. Hal ini diperkuat kalimat kedua: 'Ia selalu membantu ibu ... dan teman-temannya'."
+  },
+  {
+    "q": "Bacalah kalimat berikut! \"Bagai air di daun talas, ilmu yang dimiliki Budi tidak pernah membekas karena ia tidak pernah mengamalkannya.\" Makna peribahasa \"bagai air di daun talas\" adalah ...",
+    "options": ["mudah hilang atau tidak membekas", "sangat berharga", "bertahan lama", "menyegarkan hati"],
+    "key": "A",
+    "pembahasan": "Peribahasa 'bagai air di daun talas' menggambarkan sesuatu yang tidak menempel/mudah hilang. Dalam konteks kalimat, ilmu yang tidak diamalkan akan mudah hilang."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Anak-anak suka makan es krim. Es krim sebaiknya tidak dikonsumsi berlebihan karena mengandung gula tinggi. Menurut saya, es krim adalah makanan terbaik di dunia.\" Pernyataan yang merupakan fakta adalah ...",
+    "options": ["Menurut saya, es krim adalah makanan terbaik di dunia.", "Es krim sebaiknya tidak dikonsumsi berlebihan.", "Anak-anak suka makan es krim.", "Es krim adalah makanan favorit semua orang."],
+    "key": "B",
+    "pembahasan": "Fakta adalah pernyataan yang dapat dibuktikan kebenarannya. 'Es krim mengandung gula tinggi' adalah fakta ilmiah. Sedangkan 'terbaik di dunia', 'suka makan es krim', dan 'favorit semua orang' merupakan opini/pendapat."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Vaksin COVID-19 telah diuji klinis oleh para ahli. Hasil uji menunjukkan vaksin aman dan efektif. Pemerintah pun mengadakan program vaksinasi massal.\" Pernyataan yang menunjukkan keakuratan informasi adalah ...",
+    "options": ["Vaksin COVID-19 belum diuji sama sekali.", "Vaksin telah diuji klinis oleh para ahli.", "Vaksin tidak aman digunakan.", "Semua orang wajib menolak vaksin."],
+    "key": "B",
+    "pembahasan": "Keakuratan informasi didukung oleh fakta yang benar. Teks menyatakan vaksin 'telah diuji klinis oleh para ahli', ini sesuai fakta. Pilihan A, C, D bertentangan dengan teks dan tidak akurat."
+  },
+  {
+    "q": "Bacalah kutipan berikut! \"Ketika mengetahui ibunya sakit, Adi segera pulang dari sekolah dan merawat ibunya dengan penuh kasih.\" Perasaan yang muncul setelah membaca kutipan tersebut adalah ...",
+    "options": ["marah", "terharu", "bosan", "takut"],
+    "key": "B",
+    "pembahasan": "Kutipan menggambarkan kasih sayang anak kepada ibunya. Respons emosional yang wajar muncul adalah terharu (tersentuh hati), bukan marah, bosan, atau takut."
+  },
+  {
+    "q": "Bacalah kutipan berikut! \"Lina menyesal karena berbohong kepada gurunya. Ia meminta maaf dengan tulus dan berjanji tidak akan mengulanginya.\" Refleksi yang tepat untuk diri kita berdasarkan cerita tersebut adalah ...",
+    "options": ["Berbohong itu baik agar tidak dimarahi.", "Kita harus berani mengakui kesalahan dan meminta maaf.", "Meminta maaf adalah tanda kelemahan.", "Menyesal tidak perlu dilakukan."],
+    "key": "B",
+    "pembahasan": "Tokoh Lina menyesal dan meminta maaf dengan tulus. Nilai yang dapat direfleksikan adalah keberanian mengakui kesalahan dan meminta maaf, bukan menormalkan kebohongan atau menganggap permintaan maaf sebagai kelemahan."
+  }
+]
+</script>
+
+<!-- ─── Bahasa Indonesia: PGK MCMA ─── -->
+<script type="application/json" id="data-indo-pgkm">
+[
+  {
+    "q": "Bacalah teks berikut! \"Komodo merupakan hewan endemik Indonesia yang hidup di Pulau Komodo, Rinca, Flores, dan Padar. Panjang tubuhnya dapat mencapai 3 meter dengan berat hingga 70 kg. Komodo adalah karnivora yang memakan daging bangkai dan hewan kecil.\" Pilih semua pernyataan yang sesuai dengan teks.",
+    "options": ["Komodo hidup di Pulau Komodo dan Rinca.", "Panjang komodo dapat mencapai 3 meter.", "Komodo hanya memakan tumbuhan.", "Berat komodo bisa mencapai 70 kg."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: sesuai teks (Komodo & Rinca disebut) ✓. B: panjang hingga 3 meter ✓. C: salah, komodo karnivora pemakan daging ✗. D: berat hingga 70 kg ✓. Jawaban: A, B, D."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Candi Borobudur terletak di Magelang, Jawa Tengah. Candi ini dibangun pada abad ke-8 oleh Dinasti Syailendra. Borobudur merupakan candi Buddha terbesar di dunia dan ditetapkan sebagai Warisan Dunia UNESCO pada tahun 1991.\" Pilih semua pernyataan yang sesuai dengan teks.",
+    "options": ["Candi Borobudur terletak di Jawa Tengah.", "Candi Borobudur dibangun pada abad ke-8.", "Candi Borobudur adalah candi Hindu terbesar.", "Borobudur ditetapkan sebagai Warisan Dunia UNESCO tahun 1991."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: terletak di Magelang, Jawa Tengah ✓. B: dibangun abad ke-8 ✓. C: salah, Borobudur adalah candi Buddha terbesar ✗. D: Warisan Dunia UNESCO 1991 ✓. Jawaban: A, B, D."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Karena hujan deras sejak pagi, sungai di desa itu meluap. Airnya merendam jalan dan rumah warga. Warga pun mengungsi ke tempat yang lebih tinggi.\" Pilih semua pernyataan yang benar tentang hubungan sebab-akibat dalam teks.",
+    "options": ["Hujan deras menyebabkan sungai meluap.", "Sungai meluap menyebabkan rumah terendam.", "Warga mengungsi karena rumahnya kering.", "Hujan deras terjadi selama berhari-hari."],
+    "keys": ["A", "B"],
+    "pembahasan": "A: hubungan sebab-akibat pertama ✓. B: hubungan sebab-akibat kedua ✓. C: alasan mengungsi adalah rumah terendam (bukan kering) ✗. D: teks menyebut 'sejak pagi', bukan berhari-hari ✗. Jawaban: A, B."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Desa Sukamaju dan Desa Mekarsari sama-sama bertani. Namun, hasil panen Desa Sukamaju lebih tinggi karena menggunakan irigasi modern, sedangkan Desa Mekarsari masih mengandalkan air hujan.\" Pilih semua pernyataan yang benar.",
+    "options": ["Kedua desa sama-sama bertani.", "Hasil panen Mekarsari lebih tinggi.", "Sukamaju menggunakan irigasi modern.", "Mekarsari mengandalkan air hujan."],
+    "keys": ["A", "C", "D"],
+    "pembahasan": "A: kedua desa bertani ✓. B: salah, Sukamaju lebih tinggi ✗. C: Sukamaju pakai irigasi modern ✓. D: Mekarsari mengandalkan air hujan ✓. Jawaban: A, C, D."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Di sebuah hutan hiduplah dua ekor kancil bersaudara. Kancil Kecil rajin menabung makanan, sedangkan Kancil Besar lebih suka bermain. Ketika musim kemarau tiba, Kancil Besar kelaparan dan meminta makanan kepada Kancil Kecil. Kancil Kecil pun berbagi dengan ikhlas.\" Pilih semua pernyataan yang benar.",
+    "options": ["Kancil Kecil berwatak rajin.", "Kancil Besar suka bermain.", "Kancil Kecil bersifat kikir.", "Kancil Kecil berbagi dengan ikhlas."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: Kancil Kecil rajin menabung makanan ✓. B: Kancil Besar suka bermain ✓. C: salah, ia berbagi dengan ikhlas ✗. D: sesuai teks ✓. Jawaban: A, B, D."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Setiap hari Andi dan Budi bertengkar karena memperebutkan mainan. Suatu hari ibu menasihati mereka agar saling berbagi. Sejak saat itu, Andi dan Budi bermain bersama dengan rukun.\" Pilih semua pernyataan yang benar.",
+    "options": ["Konflik terjadi karena memperebutkan mainan.", "Ibu menasihati Andi dan Budi.", "Andi dan Budi tetap bertengkar setelah dinasihati.", "Setelah dinasihati, mereka bermain dengan rukun."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: sebab konflik = memperebutkan mainan ✓. B: ibu menasihati ✓. C: salah, mereka berubah rukun ✗. D: perubahan sikap setelah dinasihati ✓. Jawaban: A, B, D."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Cerita tentang Rani yang selalu membuang sampah pada tempatnya. Ia juga rajin menanam pohon di halaman rumah dan mengajak teman-temannya peduli lingkungan.\" Pilih semua pernyataan yang mencerminkan relevansi cerita dengan kehidupan sehari-hari.",
+    "options": ["Kita harus membuang sampah pada tempatnya.", "Menanam pohon membantu menjaga lingkungan.", "Membuang sampah di sungai adalah hal baik.", "Mengajak teman peduli lingkungan itu bermanfaat."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: sesuai tindakan Rani ✓. B: sesuai ✓. C: bertentangan dengan pesan cerita ✗. D: sesuai ✓. Jawaban: A, B, D."
+  },
+  {
+    "q": "Bacalah cerita berikut! \"Dongeng Semut dan Belalang mengisahkan semut yang rajin mengumpulkan makanan sejak musim panas, sedangkan belalang hanya bersantai. Ketika musim dingin tiba, belalang kelaparan dan ditolong semut.\" Pilih semua pernyataan yang merupakan pesan moral cerita.",
+    "options": ["Rajin bekerja lebih baik daripada bermalas-malasan.", "Kita perlu mempersiapkan masa depan sejak dini.", "Bermalas-malasan akan menguntungkan.", "Kita harus suka menolong sesama."],
+    "keys": ["A", "B", "D"],
+    "pembahasan": "A: moral utama cerita ✓. B: semut mempersiapkan bekal ✓. C: bertentangan dengan moral cerita ✗. D: semut menolong belalang ✓. Jawaban: A, B, D."
+  }
+]
+</script>
+
+<!-- ─── Bahasa Indonesia: PGK Kategori (Benar/Salah) ─── -->
+<script type="application/json" id="data-indo-pgkk">
+[
+  {
+    "q": "Bacalah langkah-langkah membuat teh manis berikut! (1) Didihkan air. (2) Masukkan teh dan gula. (3) Aduk hingga larut. (4) Tuang ke gelas dan sajikan. Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Air dididihkan terlebih dahulu.", "Gula dimasukkan sebelum teh.", "Teh dan gula diaduk hingga larut.", "Teh disajikan sebelum diaduk."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Langkah 1: air dididihkan ✓. Langkah 2: teh dan gula dimasukkan bersamaan (bukan gula dulu) ✗. Langkah 3: diaduk hingga larut ✓. Langkah 4: disajikan setelah diaduk ✗."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Ayam dan sapi adalah hewan ternak. Ayam bertelur, sedangkan sapi melahirkan. Ayam makan biji-bijian, sapi makan rumput.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Ayam dan sapi termasuk hewan ternak.", "Ayam melahirkan anak.", "Sapi makan rumput.", "Ayam dan sapi berkembang biak dengan cara yang sama."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Keduanya hewan ternak ✓. Ayam bertelur (ovipar), bukan melahirkan ✗. Sapi makan rumput ✓. Cara berkembang biak berbeda (ovipar vs vivipar) ✗."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Rina bersiap pergi ke sekolah. Ia melihat langit gelap dan awan tebal. Rina teringat bahwa ia belum membawa payung.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Rina akan berangkat ke sekolah.", "Cuaca hari itu cerah.", "Kemungkinan besar akan turun hujan.", "Rina tidak perlu membawa payung."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Rina bersiap ke sekolah ✓. Langit gelap + awan tebal = tidak cerah ✗. Tanda-tanda tersebut memprediksi hujan ✓. Karena akan hujan, payung perlu dibawa ✗."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Seorang nelayan menemukan botol berisi pesan di tepi pantai. Dalam pesan itu tertulis permintaan tolong dari seseorang yang terdampar di pulau kecil. Sang nelayan pun segera mencari perahu untuk menolong.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Sang nelayan akan berusaha menolong orang dalam pesan.", "Pesan dalam botol berisi undangan pesta.", "Orang dalam pesan sedang terdampar di pulau.", "Nelayan mengabaikan pesan tersebut."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Nelayan mencari perahu untuk menolong ✓. Pesan berisi permintaan tolong, bukan undangan ✗. Orang tersebut terdampar di pulau ✓. Nelayan bertindak, tidak mengabaikan ✗."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Cara menanam cabai: siapkan bibit, siapkan media tanam, tanam bibit, siram secara teratur, dan beri pupuk.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Teks tersebut menjelaskan cara menanam cabai.", "Teks menyebutkan bahwa cabai tidak perlu disiram.", "Teks menyebutkan pemberian pupuk pada cabai.", "Teks tidak menguraikan langkah-langkah menanam."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Teks memang cara menanam cabai ✓. Justru disebut 'siram secara teratur' ✗. Ada langkah 'beri pupuk' ✓. Teks menguraikan langkah-langkahnya ✗."
+  },
+  {
+    "q": "Bacalah teks berikut! \"Teks menjelaskan tentang manfaat berkebun bagi anak: melatih kesabaran, menumbuhkan tanggung jawab, dan menambah pengetahuan tentang tanaman.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Judul yang tepat adalah \"Manfaat Berkebun bagi Anak\".", "Simpulan teks bahwa berkebun tidak bermanfaat.", "Teks menyebutkan berkebun melatih kesabaran.", "Teks membahas bahaya berkebun."],
+    "keys": ["Benar", "Salah", "Benar", "Salah"],
+    "pembahasan": "Judul sesuai isi ✓. Simpulan teks justru bermanfaat ✗. Teks menyebut 'melatih kesabaran' ✓. Teks tidak membahas bahaya ✗."
+  },
+  {
+    "q": "Bacalah puisi berikut! \"Ombak bergulung riang, menyapu pasir putih, menari bersama angin, bernyanyi sepanjang hari.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Kata \"riang\" menggambarkan suasana gembira.", "Kata \"menari\" digunakan secara kiasan untuk ombak.", "Puisi tersebut bertema kesedihan.", "Puisi menggunakan bahasa yang membosankan."],
+    "keys": ["Benar", "Benar", "Salah", "Salah"],
+    "pembahasan": "'Riang' = gembira ✓. 'Menari' adalah personifikasi ombak ✓. Tema puisi adalah keriangan alam, bukan kesedihan ✗. Diksi yang dipilih indah/puitis ✗."
+  },
+  {
+    "q": "Bacalah kutipan berikut! \"Hujan turun rintik-rintik, seperti jari-jari halus yang menyentuh bumi dengan lembut.\" Tentukan Benar/Salah untuk setiap pernyataan.",
+    "statements": ["Penulis menggunakan perumpamaan (simile) dalam kalimatnya.", "Kalimat tersebut menggambarkan hujan yang lembut.", "Penulis menggunakan bahasa yang kasar.", "Kalimat tersebut tidak mengandung majas."],
+    "keys": ["Benar", "Benar", "Salah", "Salah"],
+    "pembahasan": "Frasa 'seperti jari-jari halus' = simile ✓. Menggambarkan hujan lembut ✓. Diksi indah, tidak kasar ✗. Kalimat mengandung majas simile ✗."
+  }
+]
+</script>
+
+
+<!-- ══════════════════════════════════════════════════════════════════════
+     ██  KODE APLIKASI — JANGAN EDIT DI BAWAH INI  ██
+     ══════════════════════════════════════════════════════════════════════ -->
 <script>
-/* =========================================================
-   BAGIAN 1 — DATA SOAL MATEMATIKA SD/MI
-   ========================================================= */
+/* ---------- Loader: baca JSON dari blok <script> di atas ---------- */
+function loadData(id) {
+  const el = document.getElementById(id);
+  if (!el) { console.error('Blok data tidak ditemukan: ' + id); return []; }
+  try {
+    return JSON.parse(el.textContent.trim());
+  } catch (err) {
+    const match = err.message.match(/position (\d+)/);
+    let detail = '';
+    if (match) {
+      const pos = parseInt(match[1], 10);
+      const txt = el.textContent;
+      const line = txt.slice(0, pos).split('\n').length;
+      const col  = pos - txt.slice(0, pos).lastIndexOf('\n');
+      detail = ` (kira-kira baris ${line}, kolom ${col} di dalam blok "${id}")`;
+    }
+    console.error(`❌ JSON rusak di "${id}"${detail}:`, err.message);
+    return [];
+  }
+}
 
-const M_PG = [
-  { no:1, q:"Urutan pecahan dari terkecil ke terbesar: 0,35; 2/5; 30%; 0,4 adalah ...",
-    options:["30%; 0,35; 2/5; 0,4","0,35; 30%; 2/5; 0,4","30%; 2/5; 0,35; 0,4","0,35; 0,4; 30%; 2/5"],
-    key:"A",
-    pembahasan:"Ubah ke persen: 0,35 = 35%; 2/5 = 40%; 30% = 30%; 0,4 = 40%. Urutan dari terkecil: 30% < 0,35 < 2/5 = 0,4. Jadi jawabannya 30%; 0,35; 2/5; 0,4." },
+/* ---------- Validator ---------- */
+function validate(items, type, label, errors) {
+  if (!Array.isArray(items)) { errors.push(`[${label}] Data bukan array.`); return; }
+  if (items.length === 0)    { errors.push(`[${label}] Data kosong.`); return; }
+  items.forEach((item, i) => {
+    const no = i + 1;
+    if (!item.q || typeof item.q !== 'string') errors.push(`[${label} #${no}] "q" kosong.`);
+    if (type === 'pg' || type === 'pgkm') {
+      if (!Array.isArray(item.options) || item.options.length < 2) errors.push(`[${label} #${no}] "options" kurang dari 2.`);
+      else item.options.forEach((o, j) => { if (typeof o !== 'string' || !o.trim()) errors.push(`[${label} #${no}] opsi ke-${j+1} kosong.`); });
+    }
+    if (type === 'pg') {
+      if (!item.key) errors.push(`[${label} #${no}] "key" kosong.`);
+      else if (Array.isArray(item.options) && !item.options.some((_, j) => String.fromCharCode(65+j) === item.key)) errors.push(`[${label} #${no}] "key" (${item.key}) tidak ada di options.`);
+    }
+    if (type === 'pgkm') {
+      if (!Array.isArray(item.keys) || !item.keys.length) errors.push(`[${label} #${no}] "keys" kosong.`);
+      else if (Array.isArray(item.options)) {
+        item.keys.forEach(k => { if (!item.options.some((_, j) => String.fromCharCode(65+j) === k)) errors.push(`[${label} #${no}] key "${k}" tidak ada di options.`); });
+      }
+    }
+    if (type === 'pgkk') {
+      if (!Array.isArray(item.statements) || !item.statements.length) errors.push(`[${label} #${no}] "statements" kosong.`);
+      if (!Array.isArray(item.keys)) errors.push(`[${label} #${no}] "keys" kosong.`);
+      else {
+        if (Array.isArray(item.statements) && item.statements.length !== item.keys.length) errors.push(`[${label} #${no}] jumlah statements (${item.statements.length}) ≠ keys (${item.keys.length}).`);
+        item.keys.forEach((k, j) => { if (k !== 'Benar' && k !== 'Salah') errors.push(`[${label} #${no}] keys[${j}] = "${k}", harus "Benar"/"Salah".`); });
+      }
+    }
+    if (!item.pembahasan || typeof item.pembahasan !== 'string') errors.push(`[${label} #${no}] "pembahasan" kosong.`);
+  });
+}
 
-  { no:2, q:"Rina membeli baju harga Rp120.000 dengan diskon 25%. Ia membayar dengan uang Rp100.000. Kembalian Rina adalah ...",
-    options:["Rp10.000","Rp15.000","Rp20.000","Rp30.000"],
-    key:"A",
-    pembahasan:"Diskon = 25% × Rp120.000 = Rp30.000. Harga bayar = Rp120.000 − Rp30.000 = Rp90.000. Kembalian = Rp100.000 − Rp90.000 = Rp10.000." },
-
-  { no:3, q:"Pak Budi memiliki 3/4 kg gula, membeli lagi 0,5 kg, lalu menggunakan 40% dari total gula untuk membuat kue. Gula yang tersisa adalah ...",
-    options:["1/2 kg","2/3 kg","3/4 kg","4/5 kg"],
-    key:"C",
-    pembahasan:"Total gula = 3/4 + 0,5 = 0,75 + 0,5 = 1,25 kg. Gula terpakai = 40% × 1,25 = 0,5 kg. Sisa = 1,25 − 0,5 = 0,75 kg = 3/4 kg." },
-
-  { no:6, q:"Lampu A menyala setiap 6 detik dan lampu B setiap 8 detik. Kedua lampu menyala bersama setiap ... detik.",
-    options:["12","18","24","48"],
-    key:"C",
-    pembahasan:"KPK dari 6 dan 8. 6 = 2 × 3, 8 = 2³. KPK = 2³ × 3 = 24. Jadi kedua lampu menyala bersama setiap 24 detik." },
-
-  { no:7, q:"24 buku dan 36 pensil akan dibagi rata ke beberapa kelompok. Jumlah kelompok terbanyak yang dapat dibentuk adalah ...",
-    options:["6","8","12","18"],
-    key:"C",
-    pembahasan:"FPB dari 24 dan 36. 24 = 2³ × 3, 36 = 2² × 3². FPB = 2² × 3 = 12. Jadi kelompok terbanyak adalah 12." },
-
-  { no:10, q:"Perbandingan uang Ani dan Budi adalah 3 : 5. Jika uang Budi Rp75.000, uang Ani adalah ...",
-    options:["Rp30.000","Rp45.000","Rp50.000","Rp60.000"],
-    key:"B",
-    pembahasan:"Ani : Budi = 3 : 5. Uang Ani = (3/5) × Rp75.000 = Rp45.000." },
-
-  { no:11, q:"Resep untuk 4 orang membutuhkan 300 g beras. Untuk 10 orang, beras yang dibutuhkan adalah ...",
-    options:["600 g","700 g","750 g","800 g"],
-    key:"C",
-    pembahasan:"Perbandingan senilai: 4 orang → 300 g, 10 orang → x. x = (10/4) × 300 = 750 g." },
-
-  { no:12, q:"Bangun datar yang memiliki 4 sisi sama panjang dan 4 sudut siku-siku adalah ...",
-    options:["persegi","persegi panjang","belah ketupat","trapesium"],
-    key:"A",
-    pembahasan:"Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku (90°). Persegi panjang hanya sisi berhadapan yang sama panjang; belah ketupat sudutnya tidak siku-siku; trapesium hanya sepasang sisi sejajar." },
-
-  { no:13, q:"Jaring-jaring yang dapat dilipat menjadi kubus terdiri dari ... persegi.",
-    options:["4","5","6","8"],
-    key:"C",
-    pembahasan:"Kubus memiliki 6 sisi berbentuk persegi, sehingga jaring-jaringnya terdiri dari 6 persegi." },
-
-  { no:14, q:"Sebuah persegi panjang berukuran 12 cm × 8 cm. Di dalamnya terdapat segitiga dengan alas 12 cm dan tinggi 8 cm. Luas daerah di luar segitiga adalah ...",
-    options:["24 cm²","36 cm²","48 cm²","60 cm²"],
-    key:"C",
-    pembahasan:"Luas persegi panjang = 12 × 8 = 96 cm². Luas segitiga = ½ × 12 × 8 = 48 cm². Luas di luar segitiga = 96 − 48 = 48 cm²." },
-
-  { no:15, q:"Bangun gabungan persegi panjang 12 cm × 5 cm dan persegi 5 cm × 5 cm ditempel tepat di sisi kanan sehingga membentuk persegi panjang 17 cm × 5 cm. Keliling bangun gabungan adalah ...",
-    options:["34 cm","40 cm","44 cm","50 cm"],
-    key:"C",
-    pembahasan:"Bangun gabungan membentuk persegi panjang 17 cm × 5 cm. Keliling = 2 × (17 + 5) = 2 × 22 = 44 cm." },
-
-  { no:18, q:"Sudut yang besarnya sama dengan 3/4 putaran penuh adalah ...",
-    options:["90°","180°","270°","360°"],
-    key:"C",
-    pembahasan:"Satu putaran penuh = 360°. 3/4 × 360° = 270°." },
-
-  { no:19, q:"2,5 km + 300 m = ... m",
-    options:["280","550","2.800","5.300"],
-    key:"C",
-    pembahasan:"2,5 km = 2,5 × 1.000 = 2.500 m. 2.500 + 300 = 2.800 m." },
-
-  { no:20, q:"Mobil menempuh jarak 180 km dalam waktu 3 jam. Kecepatan rata-rata mobil adalah ...",
-    options:["50 km/jam","60 km/jam","70 km/jam","90 km/jam"],
-    key:"B",
-    pembahasan:"Kecepatan = jarak / waktu = 180 / 3 = 60 km/jam." },
-
-  { no:21, q:"Sepeda bergerak dengan kecepatan 12 km/jam menempuh jarak 36 km. Waktu yang diperlukan adalah ...",
-    options:["2 jam","3 jam","4 jam","6 jam"],
-    key:"B",
-    pembahasan:"Waktu = jarak / kecepatan = 36 / 12 = 3 jam." },
-
-  { no:24, q:"Data banyak siswa yang menyukai buah: apel 8, jeruk 6, mangga 10, pisang 4. Buah yang paling banyak disukai adalah ...",
-    options:["apel","jeruk","mangga","pisang"],
-    key:"C",
-    pembahasan:"Dari data: apel 8, jeruk 6, mangga 10, pisang 4. Nilai tertinggi adalah mangga (10)." },
-
-  { no:25, q:"Diagram batang menunjukkan data: Senin 5, Selasa 7, Rabu 6, Kamis 8. Selisih data tertinggi dan terendah adalah ...",
-    options:["2","3","4","5"],
-    key:"B",
-    pembahasan:"Data tertinggi = 8 (Kamis), data terendah = 5 (Senin). Selisih = 8 − 5 = 3." }
-];
-
-const M_PGKM = [
-  { no:4, q:"Pilih semua pernyataan yang benar.",
-    options:["2/3 + 1/6 = 5/6","0,75 > 3/4","25% dari 80 = 20","1/2 : 2/5 = 5/4"],
-    keys:["A","C","D"],
-    pembahasan:"A: 2/3 + 1/6 = 4/6 + 1/6 = 5/6 ✓. B: 0,75 = 3/4, tidak lebih besar ✗. C: 25% × 80 = 20 ✓. D: 1/2 : 2/5 = 1/2 × 5/2 = 5/4 ✓. Jawaban: A, C, D." },
-
-  { no:5, q:"Pilih semua pernyataan yang benar tentang operasi bilangan.",
-    options:["0,4 × 2,5 = 1","3/5 + 20% = 0,8","1,2 − 1/4 = 0,95","2/3 × 0,6 = 0,5"],
-    keys:["A","B","C"],
-    pembahasan:"A: 0,4 × 2,5 = 1 ✓. B: 0,6 + 0,2 = 0,8 ✓. C: 1,2 − 0,25 = 0,95 ✓. D: 2/3 × 0,6 = 2/3 × 3/5 = 2/5 = 0,4 ≠ 0,5 ✗. Jawaban: A, B, C." },
-
-  { no:16, q:"Pilih semua pernyataan yang benar.",
-    options:["Volume kubus rusuk 6 cm adalah 216 cm³.","Volume balok 10 cm × 4 cm × 3 cm adalah 120 cm³.","Volume tabung r = 7 cm dan t = 10 cm adalah 1.540 cm³.","2 liter sama dengan 200 cm³."],
-    keys:["A","B","C"],
-    pembahasan:"A: 6³ = 216 ✓. B: 10 × 4 × 3 = 120 ✓. C: πr²t = 22/7 × 49 × 10 = 1.540 ✓. D: 2 liter = 2.000 cm³ ≠ 200 ✗. Jawaban: A, B, C." },
-
-  { no:17, q:"Pilih semua pernyataan yang benar.",
-    options:["Volume kubus rusuk 4 cm adalah 64 cm³.","Volume balok 8 cm × 5 cm × 2 cm adalah 80 cm³.","Volume tabung r = 10 cm dan t = 7 cm adalah 2.200 cm³.","1 m³ sama dengan 100 liter."],
-    keys:["A","B","C"],
-    pembahasan:"A: 4³ = 64 ✓. B: 8 × 5 × 2 = 80 ✓. C: 22/7 × 100 × 7 = 2.200 ✓. D: 1 m³ = 1.000 liter ≠ 100 ✗. Jawaban: A, B, C." },
-
-  { no:26, q:"Data: 5, 6, 7, 7, 8, 9. Pilih semua pernyataan yang benar.",
-    options:["Mean data adalah 7.","Modus data adalah 7.","Median data adalah 7.","Selisih data tertinggi dan terendah adalah 5."],
-    keys:["A","B","C"],
-    pembahasan:"Mean = (5+6+7+7+8+9)/6 = 42/6 = 7 ✓. Modus = 7 ✓. Median = (7+7)/2 = 7 ✓. Selisih = 9 − 5 = 4 ≠ 5 ✗. Jawaban: A, B, C." },
-
-  { no:27, q:"Data: 8, 6, 7, 9, 10, 6, 8. Pilih semua pernyataan yang benar.",
-    options:["Mean data adalah 8.","Modus data adalah 6 dan 8.","Median data adalah 8.","Data terbesar adalah 10."],
-    keys:["B","C","D"],
-    pembahasan:"Urut: 6, 6, 7, 8, 8, 9, 10. Mean = 54/7 ≈ 7,71 ≠ 8 ✗. Modus = 6 dan 8 (muncul 2×) ✓. Median = 8 ✓. Terbesar = 10 ✓. Jawaban: B, C, D." }
-];
-
-const M_PGKK = [
-  { no:8, q:"Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["KPK 12 dan 18 adalah 36.","FPB 20 dan 30 adalah 10.","Pola 3, 6, 12, 24, ... suku ke-5 adalah 48.","KPK 8 dan 12 sama dengan FPB 24 dan 36."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"KPK 12, 18 = 36 ✓. FPB 20, 30 = 10 ✓. Pola ×2: 3, 6, 12, 24, 48 ✓. KPK 8, 12 = 24; FPB 24, 36 = 12 (tidak sama) ✗." },
-
-  { no:9, q:"Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["FPB 48 dan 60 adalah 12.","KPK 10 dan 15 adalah 30.","Pola 2, 5, 8, 11, ... suku ke-6 adalah 17.","KPK 6 dan 9 adalah 54."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"FPB 48, 60 = 12 ✓. KPK 10, 15 = 30 ✓. Pola +3: 2, 5, 8, 11, 14, 17 ✓. KPK 6, 9 = 18 ≠ 54 ✗." },
-
-  { no:22, q:"Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Luas kertas A4 kira-kira 600 cm².","Volume bak 2 m × 1 m × 1 m sama dengan 2.000 liter.","Jika panjang dan lebar persegi panjang diperbesar 2 kali, luasnya menjadi 2 kali.","Sudut 90° lebih kecil dari sudut 120°."],
-    keys:["Benar","Benar","Salah","Benar"],
-    pembahasan:"A4 ≈ 21 × 29,7 ≈ 623 cm² ≈ 600 ✓. 2 × 1 × 1 = 2 m³ = 2.000 liter ✓. Jika panjang & lebar 2×, luas = 4× (bukan 2×) ✗. 90° < 120° ✓." },
-
-  { no:23, q:"Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Kubus memiliki 12 rusuk.","Balok memiliki 6 sisi.","Tabung memiliki 2 sisi datar dan 1 sisi lengkung.","Jika semua rusuk balok diperbesar 2 kali, volumenya menjadi 2 kali."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"Kubus 12 rusuk ✓. Balok 6 sisi ✓. Tabung: 2 lingkaran + 1 selimut lengkung ✓. Rusuk 2× → volume 8× (bukan 2×) ✗." },
-
-  { no:28, q:"Tabel nilai ulangan: Andi 70, Budi 80, Citra 90, Dita 80. Tentukan Benar/Salah.",
-    statements:["Modus nilai adalah 80.","Rata-rata nilai adalah 80.","Median nilai adalah 80.","Selisih nilai tertinggi dan terendah adalah 30."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"Modus = 80 (muncul 2×) ✓. Mean = (70+80+90+80)/4 = 320/4 = 80 ✓. Median: 70, 80, 80, 90 → (80+80)/2 = 80 ✓. Selisih = 90 − 70 = 20 ≠ 30 ✗." },
-
-  { no:29, q:"Diagram batang penjualan: Januari 20, Februari 25, Maret 30, April 25. Tentukan Benar/Salah.",
-    statements:["Penjualan tertinggi terjadi pada Maret.","Modus penjualan adalah 25.","Rata-rata penjualan adalah 25.","Penjualan April lebih tinggi dari Februari."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"Tertinggi = 30 (Maret) ✓. Modus = 25 (muncul 2×) ✓. Mean = (20+25+30+25)/4 = 100/4 = 25 ✓. April 25 = Februari 25 (tidak lebih tinggi) ✗." },
-
-  { no:30, q:"Data pengunjung perpustakaan: Senin 30, Selasa 35, Rabu 40, Kamis 35, Jumat 45. Tentukan Benar/Salah.",
-    statements:["Modus data adalah 35.","Median data adalah 35.","Rata-rata data adalah 37.","Selisih pengunjung terbanyak dan tersedikit adalah 10."],
-    keys:["Benar","Benar","Benar","Salah"],
-    pembahasan:"Modus = 35 (muncul 2×) ✓. Urut: 30, 35, 35, 40, 45 → median = 35 ✓. Mean = 185/5 = 37 ✓. Selisih = 45 − 30 = 15 ≠ 10 ✗." }
-];
-
-/* =========================================================
-   BAGIAN 2 — DATA SOAL BAHASA INDONESIA SD/MI
-   ========================================================= */
-
-const I_PG = [
-  { no:1, q:"Bacalah kalimat berikut! \"Petani di desa Sukamaju memanen padi dengan mesin modern. Hasil panen mereka meningkat pesat.\" Kata \"modern\" pada kalimat tersebut bermakna ...",
-    options:["kuno","canggih","sederhana","tradisional"],
-    key:"B",
-    pembahasan:"Kata \"modern\" bermakna 'terbaru/canggih', sehingga lawan katanya kuno/tradisional. Berdasarkan konteks kalimat, mesin modern meningkatkan hasil panen, sehingga makna yang tepat adalah canggih." },
-
-  { no:2, q:"Bacalah kalimat berikut! \"Pemerintah menggalakkan program vaksinasi untuk mencegah penularan penyakit.\" Makna kata \"vaksinasi\" adalah ...",
-    options:["pengobatan penyakit","pemberian vaksin untuk menimbulkan kekebalan","pemeriksaan kesehatan","penyuluhan gizi"],
-    key:"B",
-    pembahasan:"Vaksinasi berasal dari kata dasar 'vaksin' + akhiran '-asi' yang berarti proses pemberian vaksin. Tujuannya adalah menimbulkan kekebalan tubuh agar tidak mudah terserang penyakit." },
-
-  { no:3, q:"Bacalah teks berikut! \"Banjir melanda Kecamatan Sukarame pada Selasa malam. Sebanyak 150 rumah terendam dan 300 warga mengungsi ke balai desa.\" Fakta yang sesuai dengan teks adalah ...",
-    options:["Banjir terjadi pada Senin siang.","Warga mengungsi ke sekolah.","Sebanyak 150 rumah terendam banjir.","300 rumah rusak akibat banjir."],
-    key:"C",
-    pembahasan:"Teks menyebutkan banjir terjadi Selasa malam (bukan Senin siang), warga mengungsi ke balai desa (bukan sekolah), 150 rumah terendam, dan 300 warga (bukan rumah) mengungsi. Jawaban yang sesuai fakta teks adalah 150 rumah terendam banjir." },
-
-  { no:4, q:"Bacalah teks berikut! \"Festival Budaya Nusantara digelar di Lapangan Merdeka selama tiga hari, mulai 10 hingga 12 Mei. Acara ini menampilkan tari tradisional dari 15 provinsi.\" Data spesifik yang terdapat dalam teks adalah ...",
-    options:["Festival digelar di balai kota.","Festival berlangsung selama tiga hari.","Acara diikuti 20 provinsi.","Festival dimulai tanggal 12 Mei."],
-    key:"B",
-    pembahasan:"Data spesifik berdasarkan teks: lokasi di Lapangan Merdeka (bukan balai kota), durasi 3 hari, diikuti 15 provinsi (bukan 20), dimulai 10 Mei (bukan 12 Mei). Jawaban yang benar adalah 'Festival berlangsung selama tiga hari'." },
-
-  { no:9, q:"Bacalah cerita berikut! \"Pagi itu di tepi sawah, Rani berjalan riang sambil membawa bekal. Burung-burung berkicau menyambut mentari. Ia akan mengantar makan siang untuk ayahnya yang sedang bertani.\" Latar tempat cerita tersebut adalah ...",
-    options:["di pasar","di tepi sawah","di sekolah","di hutan"],
-    key:"B",
-    pembahasan:"Latar tempat ditunjukkan oleh frasa \"di tepi sawah\" pada kalimat pertama. Latar waktu 'pagi itu', latar suasana 'riang'." },
-
-  { no:10, q:"Bacalah cerita berikut! \"Suatu hari, Kancil berjalan di hutan dan bertemu Buaya. Kancil yang cerdik berhasil mengelabui Buaya dengan tipu dayanya.\" Tokoh utama dalam cerita tersebut adalah ...",
-    options:["Buaya","Petani","Kancil","Kera"],
-    key:"C",
-    pembahasan:"Tokoh utama adalah tokoh yang mendominasi cerita. Kancil adalah tokoh yang aktif berjalan dan mengelabui Buaya sehingga menjadi tokoh utama." },
-
-  { no:11, q:"Bacalah paragraf berikut! \"Mangrove memiliki banyak manfaat bagi lingkungan pesisir. Akar mangrove mampu menahan abrasi pantai. Selain itu, mangrove menjadi tempat hidup berbagai jenis ikan dan udang. Hutan mangrove juga menjadi rumah bagi burung-burung air.\" Ide pokok paragraf tersebut adalah ...",
-    options:["Mangrove menjadi rumah burung air.","Manfaat mangrove bagi lingkungan pesisir.","Ikan dan udang hidup di mangrove.","Akar mangrove menahan abrasi."],
-    key:"B",
-    pembahasan:"Kalimat pertama menyatakan gagasan utama: 'Mangrove memiliki banyak manfaat bagi lingkungan pesisir'. Kalimat-kalimat berikutnya adalah gagasan pendukung yang menjelaskan manfaat tersebut." },
-
-  { no:12, q:"Bacalah paragraf berikut! \"Olahraga sangat penting bagi kesehatan. Dengan berolahraga, tubuh menjadi lebih bugar. Olahraga juga dapat mengurangi risiko penyakit jantung. Selain itu, olahraga membuat pikiran lebih segar.\" Gagasan pendukung paragraf tersebut adalah ...",
-    options:["Olahraga membuat tubuh bugar, mengurangi risiko penyakit jantung, dan menyegarkan pikiran.","Olahraga hanya bermanfaat untuk jantung.","Olahraga tidak perlu dilakukan setiap hari.","Olahraga hanya untuk atlet."],
-    key:"A",
-    pembahasan:"Gagasan pendukung adalah kalimat-kalimat penjelas. Dalam paragraf ini disebutkan tiga manfaat olahraga: tubuh bugar, mengurangi risiko penyakit jantung, dan pikiran lebih segar." },
-
-  { no:15, q:"Bacalah kalimat berikut! \"Rina adalah anak yang ringan tangan. Ia selalu membantu ibu di rumah dan teman-temannya di sekolah.\" Makna ungkapan \"ringan tangan\" adalah ...",
-    options:["suka memukul","suka menolong","malas bekerja","tangan yang lemah"],
-    key:"B",
-    pembahasan:"Ungkapan 'ringan tangan' bermakna suka menolong/mudah membantu orang lain. Hal ini diperkuat kalimat kedua: 'Ia selalu membantu ibu ... dan teman-temannya'." },
-
-  { no:16, q:"Bacalah kalimat berikut! \"Bagai air di daun talas, ilmu yang dimiliki Budi tidak pernah membekas karena ia tidak pernah mengamalkannya.\" Makna peribahasa \"bagai air di daun talas\" adalah ...",
-    options:["mudah hilang atau tidak membekas","sangat berharga","bertahan lama","menyegarkan hati"],
-    key:"A",
-    pembahasan:"Peribahasa 'bagai air di daun talas' menggambarkan sesuatu yang tidak menempel/mudah hilang. Dalam konteks kalimat, ilmu yang tidak diamalkan akan mudah hilang." },
-
-  { no:21, q:"Bacalah teks berikut! \"Anak-anak suka makan es krim. Es krim sebaiknya tidak dikonsumsi berlebihan karena mengandung gula tinggi. Menurut saya, es krim adalah makanan terbaik di dunia.\" Pernyataan yang merupakan fakta adalah ...",
-    options:["Menurut saya, es krim adalah makanan terbaik di dunia.","Es krim sebaiknya tidak dikonsumsi berlebihan.","Anak-anak suka makan es krim.","Es krim adalah makanan favorit semua orang."],
-    key:"B",
-    pembahasan:"Fakta adalah pernyataan yang dapat dibuktikan kebenarannya. 'Es krim mengandung gula tinggi' adalah fakta ilmiah. Sedangkan 'terbaik di dunia', 'suka makan es krim', dan 'favorit semua orang' merupakan opini/pendapat." },
-
-  { no:22, q:"Bacalah teks berikut! \"Vaksin COVID-19 telah diuji klinis oleh para ahli. Hasil uji menunjukkan vaksin aman dan efektif. Pemerintah pun mengadakan program vaksinasi massal.\" Pernyataan yang menunjukkan keakuratan informasi adalah ...",
-    options:["Vaksin COVID-19 belum diuji sama sekali.","Vaksin telah diuji klinis oleh para ahli.","Vaksin tidak aman digunakan.","Semua orang wajib menolak vaksin."],
-    key:"B",
-    pembahasan:"Keakuratan informasi didukung oleh fakta yang benar. Teks menyatakan vaksin 'telah diuji klinis oleh para ahli', ini sesuai fakta. Pilihan A, C, D bertentangan dengan teks dan tidak akurat." },
-
-  { no:27, q:"Bacalah kutipan berikut! \"Ketika mengetahui ibunya sakit, Adi segera pulang dari sekolah dan merawat ibunya dengan penuh kasih.\" Perasaan yang muncul setelah membaca kutipan tersebut adalah ...",
-    options:["marah","terharu","bosan","takut"],
-    key:"B",
-    pembahasan:"Kutipan menggambarkan kasih sayang anak kepada ibunya. Respons emosional yang wajar muncul adalah terharu (tersentuh hati), bukan marah, bosan, atau takut." },
-
-  { no:28, q:"Bacalah kutipan berikut! \"Lina menyesal karena berbohong kepada gurunya. Ia meminta maaf dengan tulus dan berjanji tidak akan mengulanginya.\" Refleksi yang tepat untuk diri kita berdasarkan cerita tersebut adalah ...",
-    options:["Berbohong itu baik agar tidak dimarahi.","Kita harus berani mengakui kesalahan dan meminta maaf.","Meminta maaf adalah tanda kelemahan.","Menyesal tidak perlu dilakukan."],
-    key:"B",
-    pembahasan:"Tokoh Lina menyesal dan meminta maaf dengan tulus. Nilai yang dapat direfleksikan adalah keberanian mengakui kesalahan dan meminta maaf, bukan menormalkan kebohongan atau menganggap permintaan maaf sebagai kelemahan." }
-];
-
-const I_PGKM = [
-  { no:5, q:"Bacalah teks berikut! \"Komodo merupakan hewan endemik Indonesia yang hidup di Pulau Komodo, Rinca, Flores, dan Padar. Panjang tubuhnya dapat mencapai 3 meter dengan berat hingga 70 kg. Komodo adalah karnivora yang memakan daging bangkai dan hewan kecil.\" Pilih semua pernyataan yang sesuai dengan teks.",
-    options:["Komodo hidup di Pulau Komodo dan Rinca.","Panjang komodo dapat mencapai 3 meter.","Komodo hanya memakan tumbuhan.","Berat komodo bisa mencapai 70 kg."],
-    keys:["A","B","D"],
-    pembahasan:"A: sesuai teks (Komodo & Rinca disebut) ✓. B: panjang hingga 3 meter ✓. C: salah, komodo karnivora pemakan daging ✗. D: berat hingga 70 kg ✓. Jawaban: A, B, D." },
-
-  { no:6, q:"Bacalah teks berikut! \"Candi Borobudur terletak di Magelang, Jawa Tengah. Candi ini dibangun pada abad ke-8 oleh Dinasti Syailendra. Borobudur merupakan candi Buddha terbesar di dunia dan ditetapkan sebagai Warisan Dunia UNESCO pada tahun 1991.\" Pilih semua pernyataan yang sesuai dengan teks.",
-    options:["Candi Borobudur terletak di Jawa Tengah.","Candi Borobudur dibangun pada abad ke-8.","Candi Borobudur adalah candi Hindu terbesar.","Borobudur ditetapkan sebagai Warisan Dunia UNESCO tahun 1991."],
-    keys:["A","B","D"],
-    pembahasan:"A: terletak di Magelang, Jawa Tengah ✓. B: dibangun abad ke-8 ✓. C: salah, Borobudur adalah candi Buddha terbesar ✗. D: Warisan Dunia UNESCO 1991 ✓. Jawaban: A, B, D." },
-
-  { no:13, q:"Bacalah teks berikut! \"Karena hujan deras sejak pagi, sungai di desa itu meluap. Airnya merendam jalan dan rumah warga. Warga pun mengungsi ke tempat yang lebih tinggi.\" Pilih semua pernyataan yang benar tentang hubungan sebab-akibat dalam teks.",
-    options:["Hujan deras menyebabkan sungai meluap.","Sungai meluap menyebabkan rumah terendam.","Warga mengungsi karena rumahnya kering.","Hujan deras terjadi selama berhari-hari."],
-    keys:["A","B"],
-    pembahasan:"A: hubungan sebab-akibat pertama ✓. B: hubungan sebab-akibat kedua ✓. C: alasan mengungsi adalah rumah terendam (bukan kering) ✗. D: teks menyebut 'sejak pagi', bukan berhari-hari ✗. Jawaban: A, B." },
-
-  { no:14, q:"Bacalah teks berikut! \"Desa Sukamaju dan Desa Mekarsari sama-sama bertani. Namun, hasil panen Desa Sukamaju lebih tinggi karena menggunakan irigasi modern, sedangkan Desa Mekarsari masih mengandalkan air hujan.\" Pilih semua pernyataan yang benar.",
-    options:["Kedua desa sama-sama bertani.","Hasil panen Mekarsari lebih tinggi.","Sukamaju menggunakan irigasi modern.","Mekarsari mengandalkan air hujan."],
-    keys:["A","C","D"],
-    pembahasan:"A: kedua desa bertani ✓. B: salah, Sukamaju lebih tinggi ✗. C: Sukamaju pakai irigasi modern ✓. D: Mekarsari mengandalkan air hujan ✓. Jawaban: A, C, D." },
-
-  { no:17, q:"Bacalah cerita berikut! \"Di sebuah hutan hiduplah dua ekor kancil bersaudara. Kancil Kecil rajin menabung makanan, sedangkan Kancil Besar lebih suka bermain. Ketika musim kemarau tiba, Kancil Besar kelaparan dan meminta makanan kepada Kancil Kecil. Kancil Kecil pun berbagi dengan ikhlas.\" Pilih semua pernyataan yang benar.",
-    options:["Kancil Kecil berwatak rajin.","Kancil Besar suka bermain.","Kancil Kecil bersifat kikir.","Kancil Kecil berbagi dengan ikhlas."],
-    keys:["A","B","D"],
-    pembahasan:"A: Kancil Kecil rajin menabung makanan ✓. B: Kancil Besar suka bermain ✓. C: salah, ia berbagi dengan ikhlas ✗. D: sesuai teks ✓. Jawaban: A, B, D." },
-
-  { no:18, q:"Bacalah cerita berikut! \"Setiap hari Andi dan Budi bertengkar karena memperebutkan mainan. Suatu hari ibu menasihati mereka agar saling berbagi. Sejak saat itu, Andi dan Budi bermain bersama dengan rukun.\" Pilih semua pernyataan yang benar.",
-    options:["Konflik terjadi karena memperebutkan mainan.","Ibu menasihati Andi dan Budi.","Andi dan Budi tetap bertengkar setelah dinasihati.","Setelah dinasihati, mereka bermain dengan rukun."],
-    keys:["A","B","D"],
-    pembahasan:"A: sebab konflik = memperebutkan mainan ✓. B: ibu menasihati ✓. C: salah, mereka berubah rukun ✗. D: perubahan sikap setelah dinasihati ✓. Jawaban: A, B, D." },
-
-  { no:25, q:"Bacalah cerita berikut! \"Cerita tentang Rani yang selalu membuang sampah pada tempatnya. Ia juga rajin menanam pohon di halaman rumah dan mengajak teman-temannya peduli lingkungan.\" Pilih semua pernyataan yang mencerminkan relevansi cerita dengan kehidupan sehari-hari.",
-    options:["Kita harus membuang sampah pada tempatnya.","Menanam pohon membantu menjaga lingkungan.","Membuang sampah di sungai adalah hal baik.","Mengajak teman peduli lingkungan itu bermanfaat."],
-    keys:["A","B","D"],
-    pembahasan:"A: sesuai tindakan Rani ✓. B: sesuai ✓. C: bertentangan dengan pesan cerita ✗. D: sesuai ✓. Jawaban: A, B, D." },
-
-  { no:26, q:"Bacalah cerita berikut! \"Dongeng Semut dan Belalang mengisahkan semut yang rajin mengumpulkan makanan sejak musim panas, sedangkan belalang hanya bersantai. Ketika musim dingin tiba, belalang kelaparan dan ditolong semut.\" Pilih semua pernyataan yang merupakan pesan moral cerita.",
-    options:["Rajin bekerja lebih baik daripada bermalas-malasan.","Kita perlu mempersiapkan masa depan sejak dini.","Bermalas-malasan akan menguntungkan.","Kita harus suka menolong sesama."],
-    keys:["A","B","D"],
-    pembahasan:"A: moral utama cerita ✓. B: semut mempersiapkan bekal ✓. C: bertentangan dengan moral cerita ✗. D: semut menolong belalang ✓. Jawaban: A, B, D." }
-];
-
-const I_PGKK = [
-  { no:7, q:"Bacalah langkah-langkah membuat teh manis berikut! (1) Didihkan air. (2) Masukkan teh dan gula. (3) Aduk hingga larut. (4) Tuang ke gelas dan sajikan. Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Air dididihkan terlebih dahulu.","Gula dimasukkan sebelum teh.","Teh dan gula diaduk hingga larut.","Teh disajikan sebelum diaduk."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Langkah 1: air dididihkan ✓. Langkah 2: teh dan gula dimasukkan bersamaan (bukan gula dulu) ✗. Langkah 3: diaduk hingga larut ✓. Langkah 4: disajikan setelah diaduk ✗." },
-
-  { no:8, q:"Bacalah teks berikut! \"Ayam dan sapi adalah hewan ternak. Ayam bertelur, sedangkan sapi melahirkan. Ayam makan biji-bijian, sapi makan rumput.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Ayam dan sapi termasuk hewan ternak.","Ayam melahirkan anak.","Sapi makan rumput.","Ayam dan sapi berkembang biak dengan cara yang sama."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Keduanya hewan ternak ✓. Ayam bertelur (ovipar), bukan melahirkan ✗. Sapi makan rumput ✓. Cara berkembang biak berbeda (ovipar vs vivipar) ✗." },
-
-  { no:19, q:"Bacalah teks berikut! \"Rina bersiap pergi ke sekolah. Ia melihat langit gelap dan awan tebal. Rina teringat bahwa ia belum membawa payung.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Rina akan berangkat ke sekolah.","Cuaca hari itu cerah.","Kemungkinan besar akan turun hujan.","Rina tidak perlu membawa payung."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Rina bersiap ke sekolah ✓. Langit gelap + awan tebal = tidak cerah ✗. Tanda-tanda tersebut memprediksi hujan ✓. Karena akan hujan, payung perlu dibawa ✗." },
-
-  { no:20, q:"Bacalah teks berikut! \"Seorang nelayan menemukan botol berisi pesan di tepi pantai. Dalam pesan itu tertulis permintaan tolong dari seseorang yang terdampar di pulau kecil. Sang nelayan pun segera mencari perahu untuk menolong.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Sang nelayan akan berusaha menolong orang dalam pesan.","Pesan dalam botol berisi undangan pesta.","Orang dalam pesan sedang terdampar di pulau.","Nelayan mengabaikan pesan tersebut."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Nelayan mencari perahu untuk menolong ✓. Pesan berisi permintaan tolong, bukan undangan ✗. Orang tersebut terdampar di pulau ✓. Nelayan bertindak, tidak mengabaikan ✗." },
-
-  { no:23, q:"Bacalah teks berikut! \"Cara menanam cabai: siapkan bibit, siapkan media tanam, tanam bibit, siram secara teratur, dan beri pupuk.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Teks tersebut menjelaskan cara menanam cabai.","Teks menyebutkan bahwa cabai tidak perlu disiram.","Teks menyebutkan pemberian pupuk pada cabai.","Teks tidak menguraikan langkah-langkah menanam."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Teks memang cara menanam cabai ✓. Justru disebut 'siram secara teratur' ✗. Ada langkah 'beri pupuk' ✓. Teks menguraikan langkah-langkahnya ✗." },
-
-  { no:24, q:"Bacalah teks berikut! \"Teks menjelaskan tentang manfaat berkebun bagi anak: melatih kesabaran, menumbuhkan tanggung jawab, dan menambah pengetahuan tentang tanaman.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Judul yang tepat adalah \"Manfaat Berkebun bagi Anak\".","Simpulan teks bahwa berkebun tidak bermanfaat.","Teks menyebutkan berkebun melatih kesabaran.","Teks membahas bahaya berkebun."],
-    keys:["Benar","Salah","Benar","Salah"],
-    pembahasan:"Judul sesuai isi ✓. Simpulan teks justru bermanfaat ✗. Teks menyebut 'melatih kesabaran' ✓. Teks tidak membahas bahaya ✗." },
-
-  { no:29, q:"Bacalah puisi berikut! \"Ombak bergulung riang, menyapu pasir putih, menari bersama angin, bernyanyi sepanjang hari.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Kata \"riang\" menggambarkan suasana gembira.","Kata \"menari\" digunakan secara kiasan untuk ombak.","Puisi tersebut bertema kesedihan.","Puisi menggunakan bahasa yang membosankan."],
-    keys:["Benar","Benar","Salah","Salah"],
-    pembahasan:"'Riang' = gembira ✓. 'Menari' adalah personifikasi ombak ✓. Tema puisi adalah keriangan alam, bukan kesedihan ✗. Diksi yang dipilih indah/puitis ✗." },
-
-  { no:30, q:"Bacalah kutipan berikut! \"Hujan turun rintik-rintik, seperti jari-jari halus yang menyentuh bumi dengan lembut.\" Tentukan Benar/Salah untuk setiap pernyataan.",
-    statements:["Penulis menggunakan perumpamaan (simile) dalam kalimatnya.","Kalimat tersebut menggambarkan hujan yang lembut.","Penulis menggunakan bahasa yang kasar.","Kalimat tersebut tidak mengandung majas."],
-    keys:["Benar","Benar","Salah","Salah"],
-    pembahasan:"Frasa 'seperti jari-jari halus' = simile ✓. Menggambarkan hujan lembut ✓. Diksi indah, tidak kasar ✗. Kalimat mengandung majas simile ✗." }
-];
-
-/* =========================================================
-   BAGIAN 3 — RENDER (fungsi generik dengan prefix unik)
-   ID & name diberi prefix agar tidak bentrok antar halaman
-   ========================================================= */
-
+/* ---------- Renderers ---------- */
 function panelPembahasan(id, kunciHTML, teks) {
   return `
     <button type="button" class="btn-toggle" data-target="${id}">
@@ -558,51 +656,57 @@ function panelPembahasan(id, kunciHTML, teks) {
     </div>`;
 }
 
-function renderPG(prefix, items) {
-  let html = `<div class="section-title">📝 PG Sederhana <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
-  items.forEach(item => {
-    const pid = `pb-${prefix}-pg-${item.no}`;
-    html += `<div class="question" id="q-${prefix}-pg-${item.no}">
-      <div class="q-head"><span class="q-no">${item.no}</span><span>${item.q}</span></div>
+function renderPG(prefix, items, judul) {
+  if (!items.length) return `<div class="section-title">📝 ${judul}</div><div class="section-body"><p style="color:#94a3b8;text-align:center;padding:20px">(Data belum tersedia)</p></div>`;
+  let html = `<div class="section-title">📝 ${judul} <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
+  items.forEach((item, idx) => {
+    const no = idx + 1;
+    const pid = `pb-${prefix}-pg-${no}`;
+    html += `<div class="question" id="q-${prefix}-pg-${no}">
+      <div class="q-head"><span class="q-no">${no}</span><span>${item.q}</span></div>
       <div class="options">`;
     item.options.forEach((opt, i) => {
       const L = String.fromCharCode(65 + i);
-      html += `<label><input type="radio" name="${prefix}-pg-${item.no}" value="${L}"><span class="opt-key">${L}.</span><span>${opt}</span></label>`;
+      html += `<label><input type="radio" name="${prefix}-pg-${no}" value="${L}"><span class="opt-key">${L}.</span><span>${opt}</span></label>`;
     });
     html += `</div>${panelPembahasan(pid, item.key, item.pembahasan)}</div>`;
   });
   return html + `</div>`;
 }
 
-function renderPGKM(prefix, items) {
-  let html = `<div class="section-title">☑️ PGK MCMA (Pilihan Ganda Kompleks) <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
-  items.forEach(item => {
-    const pid = `pb-${prefix}-pgkm-${item.no}`;
-    html += `<div class="question" id="q-${prefix}-pgkm-${item.no}">
-      <div class="q-head"><span class="q-no">${item.no}</span><span>${item.q}</span></div>
+function renderPGKM(prefix, items, judul) {
+  if (!items.length) return `<div class="section-title">☑️ ${judul}</div><div class="section-body"><p style="color:#94a3b8;text-align:center;padding:20px">(Data belum tersedia)</p></div>`;
+  let html = `<div class="section-title">☑️ ${judul} <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
+  items.forEach((item, idx) => {
+    const no = idx + 1;
+    const pid = `pb-${prefix}-pgkm-${no}`;
+    html += `<div class="question" id="q-${prefix}-pgkm-${no}">
+      <div class="q-head"><span class="q-no">${no}</span><span>${item.q}</span></div>
       <div class="options">`;
     item.options.forEach((opt, i) => {
       const L = String.fromCharCode(65 + i);
-      html += `<label><input type="checkbox" name="${prefix}-pgkm-${item.no}" value="${L}"><span class="opt-key">${L}.</span><span>${opt}</span></label>`;
+      html += `<label><input type="checkbox" name="${prefix}-pgkm-${no}" value="${L}"><span class="opt-key">${L}.</span><span>${opt}</span></label>`;
     });
     html += `</div>${panelPembahasan(pid, item.keys.join(', '), item.pembahasan)}</div>`;
   });
   return html + `</div>`;
 }
 
-function renderPGKK(prefix, items) {
-  let html = `<div class="section-title">📊 PGK Kategori (Benar/Salah) <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
-  items.forEach(item => {
-    const pid = `pb-${prefix}-pgkk-${item.no}`;
-    html += `<div class="question" id="q-${prefix}-pgkk-${item.no}">
-      <div class="q-head"><span class="q-no">${item.no}</span><span>${item.q}</span></div>
+function renderPGKK(prefix, items, judul) {
+  if (!items.length) return `<div class="section-title">📊 ${judul}</div><div class="section-body"><p style="color:#94a3b8;text-align:center;padding:20px">(Data belum tersedia)</p></div>`;
+  let html = `<div class="section-title">📊 ${judul} <span class="badge">${items.length} Soal</span></div><div class="section-body">`;
+  items.forEach((item, idx) => {
+    const no = idx + 1;
+    const pid = `pb-${prefix}-pgkk-${no}`;
+    html += `<div class="question" id="q-${prefix}-pgkk-${no}">
+      <div class="q-head"><span class="q-no">${no}</span><span>${item.q}</span></div>
       <table class="statement-table">
         <thead><tr><th>Pernyataan</th><th style="text-align:center">Benar</th><th style="text-align:center">Salah</th></tr></thead><tbody>`;
     item.statements.forEach((stmt, i) => {
       html += `<tr>
         <td>${i + 1}. ${stmt}</td>
-        <td class="bs"><label><input type="radio" name="${prefix}-pgkk-${item.no}-${i}" value="Benar"> B</label></td>
-        <td class="bs"><label><input type="radio" name="${prefix}-pgkk-${item.no}-${i}" value="Salah"> S</label></td>
+        <td class="bs"><label><input type="radio" name="${prefix}-pgkk-${no}-${i}" value="Benar"> B</label></td>
+        <td class="bs"><label><input type="radio" name="${prefix}-pgkk-${no}-${i}" value="Salah"> S</label></td>
       </tr>`;
     });
     html += `</tbody></table>${panelPembahasan(pid, item.keys.join(', '), item.pembahasan)}</div>`;
@@ -610,16 +714,48 @@ function renderPGKK(prefix, items) {
   return html + `</div>`;
 }
 
-/* Render kedua halaman pembahasan */
-document.getElementById('app-math').innerHTML =
-  renderPG('m', M_PG) + renderPGKM('m', M_PGKM) + renderPGKK('m', M_PGKK);
+/* ---------- Init ---------- */
+function init() {
+  const errors = [];
 
-document.getElementById('app-indo').innerHTML =
-  renderPG('i', I_PG) + renderPGKM('i', I_PGKM) + renderPGKK('i', I_PGKK);
+  const M_PG   = loadData('data-math-pg');
+  const M_PGKM = loadData('data-math-pgkm');
+  const M_PGKK = loadData('data-math-pgkk');
+  const I_PG   = loadData('data-indo-pg');
+  const I_PGKM = loadData('data-indo-pgkm');
+  const I_PGKK = loadData('data-indo-pgkk');
 
-/* =========================================================
-   BAGIAN 4 — TOGGLE PEMBAHASAN (event delegation, aman)
-   ========================================================= */
+  validate(M_PG,   'pg',   'Math PG',   errors);
+  validate(M_PGKM, 'pgkm', 'Math PGKM', errors);
+  validate(M_PGKK, 'pgkk', 'Math PGKK', errors);
+  validate(I_PG,   'pg',   'Indo PG',   errors);
+  validate(I_PGKM, 'pgkm', 'Indo PGKM', errors);
+  validate(I_PGKK, 'pgkk', 'Indo PGKK', errors);
+
+  document.getElementById('app-math').innerHTML =
+    renderPG('m', M_PG, 'PG Sederhana') +
+    renderPGKM('m', M_PGKM, 'PGK MCMA (Pilihan Ganda Kompleks)') +
+    renderPGKK('m', M_PGKK, 'PGK Kategori (Benar/Salah)');
+
+  document.getElementById('app-indo').innerHTML =
+    renderPG('i', I_PG, 'PG Sederhana') +
+    renderPGKM('i', I_PGKM, 'PGK MCMA (Pilihan Ganda Kompleks)') +
+    renderPGKK('i', I_PGKK, 'PGK Kategori (Benar/Salah)');
+
+  if (errors.length) {
+    const banner = document.createElement('div');
+    banner.className = 'error-banner';
+    banner.innerHTML = `<h3>⚠️ Ditemukan ${errors.length} masalah data</h3>
+      <p>Aplikasi tetap berjalan, tetapi periksa daftar berikut:</p>
+      <ul>${errors.map(e => `<li>${e.replace(/</g,'&lt;')}</li>`).join('')}</ul>
+      <details><summary>Detail teknis</summary><pre style="font-size:.78rem;overflow:auto">${errors.join('\n').replace(/</g,'&lt;')}</pre></details>`;
+    document.getElementById('app-math').prepend(banner.cloneNode(true));
+    document.getElementById('app-indo').prepend(banner);
+    console.warn('⚠️ Masalah data:', errors);
+  }
+}
+
+/* ---------- Toggle pembahasan ---------- */
 document.addEventListener('click', function (e) {
   const btn = e.target.closest('.btn-toggle');
   if (!btn) return;
@@ -632,11 +768,9 @@ document.addEventListener('click', function (e) {
     : `<span class="arrow">▼</span> Lihat Pembahasan`;
 });
 
-/* =========================================================
-   BAGIAN 5 — NAVIGASI HALAMAN + FULLSCREEN
-   ========================================================= */
+/* ---------- Navigasi + fullscreen ---------- */
 const landing = document.getElementById('landing');
-const pages   = {
+const pages = {
   'page-math': document.getElementById('page-math'),
   'page-indo': document.getElementById('page-indo')
 };
@@ -647,51 +781,28 @@ function showScreen(id) {
     Object.values(pages).forEach(p => { p.style.display = 'none'; });
   } else {
     landing.style.display = 'none';
-    Object.keys(pages).forEach(key => {
-      pages[key].style.display = (key === id) ? 'block' : 'none';
-    });
+    Object.keys(pages).forEach(k => { pages[k].style.display = (k === id) ? 'block' : 'none'; });
   }
   window.scrollTo(0, 0);
 }
 
 function goFullscreen() {
   const el = document.documentElement;
-  const request =
-    el.requestFullscreen ||
-    el.webkitRequestFullscreen ||
-    el.msRequestFullscreen ||
-    el.mozRequestFullScreen;
-  if (!request) return;
-  try {
-    const result = request.call(el);
-    if (result && typeof result.catch === 'function') {
-      result.catch(() => { /* fullscreen ditolak browser — abaikan */ });
-    }
-  } catch (err) {
-    /* abaikan: navigasi tetap berjalan */
-  }
+  const req = el.requestFullscreen || el.webkitRequestFullscreen || el.msRequestFullscreen || el.mozRequestFullScreen;
+  if (!req) return;
+  try { const r = req.call(el); if (r && r.catch) r.catch(() => {}); } catch (e) {}
 }
 
-/* Tombol "Mulai Pembahasan" di halaman depan */
 document.querySelectorAll('.start-btn').forEach(btn => {
-  btn.addEventListener('click', function () {
-    goFullscreen();
-    showScreen(btn.dataset.target);
-  });
+  btn.addEventListener('click', function () { goFullscreen(); showScreen(btn.dataset.target); });
 });
-
-/* Tombol Home di kanan atas header tiap halaman pembahasan */
 document.querySelectorAll('.home-btn').forEach(btn => {
-  btn.addEventListener('click', function () {
-    showScreen('landing');
-  });
+  btn.addEventListener('click', function () { showScreen('landing'); });
 });
 
-/* =========================================================
-   TAHUN COPYRIGHT OTOMATIS
-   ========================================================= */
 document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
+init();
 </script>
 </body>
 </html>
